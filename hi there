@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Olympiad Hub - Everything for Science Olympiad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🔬 Science Olympiad Hub</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Welcome to Science Olympiad Hub</h1>
+            <p>Your one-stop resource for Science Olympiad events, projects, and everything in between</p>
+            <button class="cta-btn">Get Started</button>
+        </div>
+    </section>
+
+    <section id="events" class="events-section">
+        <div class="container">
+            <h2>Science Olympiad Events</h2>
+            <div class="events-grid">
+                <div class="event-card">
+                    <h3>Anatomy & Physiology</h3>
+                    <p>Study human body systems, diseases, and health</p>
+                </div>
+                <div class="event-card">
+                    <h3>Astronomy</h3>
+                    <p>Explore celestial objects and space phenomena</p>
+                </div>
+                <div class="event-card">
+                    <h3>Chemistry Lab</h3>
+                    <p>Conduct experiments and chemical analysis</p>
+                </div>
+                <div class="event-card">
+                    <h3>Physics</h3>
+                    <p>Master mechanics, waves, and energy concepts</p>
+                </div>
+                <div class="event-card">
+                    <h3>Biology</h3>
+                    <p>Understand living organisms and ecosystems</p>
+                </div>
+                <div class="event-card">
+                    <h3>Forensics</h3>
+                    <p>Analyze evidence and solve mysteries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resources" class="resources-section">
+        <div class="container">
+            <h2>Learning Resources</h2>
+            <div class="resource-list">
+                <div class="resource-item">
+                    <h3>📚 Study Guides</h3>
+                    <p>Comprehensive study materials for all events</p>
+                </div>
+                <div class="resource-item">
+                    <h3>📺 Video Tutorials</h3>
+                    <p>Learn from expert explanations and demonstrations</p>
+                </div>
+                <div class="resource-item">
+                    <h3>🧪 Lab Experiments</h3>
+                    <p>Hands-on experiments to understand concepts</p>
+                </div>
+                <div class="resource-item">
+                    <h3>📝 Practice Tests</h3>
+                    <p>Test your knowledge with practice questions</p>
+                </div>
+                <div class="resource-item">
+                    <h3>🔗 External Links</h3>
+                    <p>Curated links to trusted science resources</p>
+                </div>
+                <div class="resource-item">
+                    <h3>👥 Community Forum</h3>
+                    <p>Connect with other Science Olympiad enthusiasts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Solar System Model</h3>
+                    <p>Build an interactive model of our solar system</p>
+                    <a href="#" class="project-link">Learn More →</a>
+                </div>
+                <div class="project-card">
+                    <h3>DNA Extraction</h3>
+                    <p>Extract DNA from fruits and observe its structure</p>
+                    <a href="#" class="project-link">Learn More →</a>
+                </div>
+                <div class="project-card">
+                    <h3>Rocket Launch</h3>
+                    <p>Design and launch a water rocket</p>
+                    <a href="#" class="project-link">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Science Olympiad Hub. All rights reserved. | Made for Science Enthusiasts 🔬</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
